@@ -1,0 +1,1140 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+[class*='col-'] {
+    float: left;
+    /* border: 1px solid gray; */
+}
+
+.row::after {
+    content: "";
+    clear: both;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    height: auto;
+    margin: auto;
+}
+
+/* Base Grid Columns */
+.col-1 { width: 8.33%; }
+.col-2 { width: 16.66%; }
+.col-3 { width: 25%; }
+.col-4 { width: 33.33%; }
+.col-5 { width: 41.66%; }
+.col-6 { width: 50%; }
+.col-7 { width: 58.33%; }
+.col-8 { width: 66.66%; }
+.col-9 { width: 75%; }
+.col-10 { width: 83.33%; }
+.col-11 { width: 91.66%; }
+.col-12 { width: 100%; }
+
+/* Breakpoints */
+@media screen and (min-width: 768px) {
+    .col-sm-1  { width: 8.33%; }
+    .col-sm-2  { width: 16.66%; }
+    .col-sm-3  { width: 25%; }
+    .col-sm-4  { width: 33.33%; }
+    .col-sm-5  { width: 41.66%; }
+    .col-sm-6  { width: 50%; }
+    .col-sm-7  { width: 58.33%; }
+    .col-sm-8  { width: 66.66%; }
+    .col-sm-9  { width: 75%; }
+    .col-sm-10 { width: 83.33%; }
+    .col-sm-11 { width: 91.66%; }
+    .col-sm-12 { width: 100%; }
+}
+
+@media screen and (min-width: 992px) {
+    .col-md-1  { width: 8.33%; }
+    .col-md-2  { width: 16.66%; }
+    .col-md-3  { width: 25%; }
+    .col-md-4  { width: 33.33%; }
+    .col-md-5  { width: 41.66%; }
+    .col-md-6  { width: 50%; }
+    .col-md-7  { width: 58.33%; }
+    .col-md-8  { width: 66.66%; }
+    .col-md-9  { width: 75%; }
+    .col-md-10 { width: 83.33%; }
+    .col-md-11 { width: 91.66%; }
+    .col-md-12 { width: 100%; }
+}
+
+@media screen and (min-width: 1200px) {
+    .col-lg-1  { width: 8.33%; }
+    .col-lg-2  { width: 16.66%; }
+    .col-lg-3  { width: 25%; }
+    .col-lg-4  { width: 33.33%; }
+    .col-lg-5  { width: 41.66%; }
+    .col-lg-6  { width: 50%; }
+    .col-lg-7  { width: 58.33%; }
+    .col-lg-8  { width: 66.66%; }
+    .col-lg-9  { width: 75%; }
+    .col-lg-10 { width: 83.33%; }
+    .col-lg-11 { width: 91.66%; }
+    .col-lg-12 { width: 100%; }
+}
+
+
+/* Top Header Styling */
+.top-header {
+  background-color: #1b4332; 
+  font-size: 20px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+}
+
+.top-header .container {
+  width: 100%;
+}
+
+.top-header-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.top-center-text span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: red;
+}
+
+.top-center-text a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.top-center-text a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+  .top-header-row {
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+  }
+}
+
+/* Top Header css end here  */
+
+
+/* Header Section Start Here */
+header {
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: transparent; 
+    padding: 15px 0;
+}
+
+header .row {
+    display: flex;
+    align-items: center; 
+}
+
+header [class*='col-'] {
+    float: none;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: auto;
+    height: 110px;
+    padding-top: 8px; 
+}
+
+header nav {
+    width: 100%;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 15px;
+}
+
+header nav ul li {
+    display: inline-block;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    font-size: 15px;
+    font-family: 'Lato', sans-serif;
+    text-transform: uppercase;
+    color: #198754; 
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover {
+    color: #111;
+}
+
+.header-btn {
+    width: 100%;
+    text-align: right;
+}
+
+.header-btn .btn {
+    padding: 10px 20px;
+    background-color: #198754;
+    border: none;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 20px;
+    white-space: nowrap;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.header-btn .btn:hover {
+    background-color: #146c43;
+}
+/* Header Section End Here */
+
+
+/* Hero Section Start Here */
+.hero-section {
+    position: relative;
+    background-image: url('../img/Green-and-White-Modern-Medical-Clinical-Care.png'); 
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    padding-top: 160px; 
+    padding-bottom: 100px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    text-align: left;
+}
+
+.hero-content .sub-title {
+    color: #198754; /* Green color */
+    font-size: 28px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-content .main-title {
+    color: #198754;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero-content .description {
+    color: #111111;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.hero-content .hero-btn {
+    display: inline-block;
+    background-color: #4CAF50; /* Bright Green */
+    color: #ffffff;
+    padding: 14px 28px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    box-shadow: 0px 4px 10px rgba(76, 175, 80, 0.3);
+}
+
+.hero-content .hero-btn i {
+    margin-left: 8px;
+    font-size: 12px;
+}
+
+.hero-content .hero-btn:hover {
+    background-color: #388E3C;
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsiveness for Hero Section */
+@media screen and (max-width: 768px) {
+    header {
+        position: relative; 
+        background-color: #fff;
+    }
+
+    .hero-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+        min-height: auto;
+    }
+    
+    .hero-content .sub-title {
+        font-size: 20px;
+    }
+
+    .hero-content .main-title {
+        font-size: 32px;
+    }
+
+    .hero-content .description {
+        font-size: 16px;
+    }
+}
+/* Hero Section End Here */
+
+
+
+/* Features Section Style */
+.features-section {
+    padding: 40px 0;
+    background-color: #ffffff;
+}
+
+
+.features-section [class*='col-'] {
+    border: none;
+}
+
+
+.feature-card {
+    text-align: center;
+    padding: 15px 10px;
+}
+
+
+.feature-card h3 {
+    color: #28a745; 
+    font-size: 24px;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 12px;
+    
+    text-shadow: 0px 3px 8px rgba(40, 167, 69, 0.25);
+    letter-spacing: 0.3px;
+}
+
+
+.feature-card p {
+    color: #28a745; 
+    font-size: 13px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.4;
+    margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+    .feature-card h3 {
+        font-size: 18px;
+    }
+    .feature-card p {
+        font-size: 12px;
+    }
+}
+
+
+/* Overview Section Style */
+.overview-section {
+    padding: 60px 0 40px 0;
+    background-color: #ffffff;
+}
+
+.overview-section [class*='col-'] {
+    border: none;
+}
+
+.overview-section .row {
+    display: flex;
+    align-items: flex-start;
+}
+
+/* Left Title Style */
+.section-title {
+    color: #0b1c2d;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.25;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+/* Right Side Green Heading */
+.highlight-text {
+    color: #28a745;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.45;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 12px;
+}
+
+/* Right Side Subtext Paragraph */
+.section-desc {
+    color: #555555;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+    .overview-section .row {
+        flex-direction: column;
+    }
+    
+    .section-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .highlight-text {
+        font-size: 17px;
+    }
+
+    .section-desc {
+        font-size: 12px;
+    }
+}
+
+
+/* Section Base Style */
+.overview-section {
+    padding: 60px 0 40px 0;
+    background-color: #ffffff;
+}
+
+.overview-section [class*='col-'] {
+    border: none;
+}
+
+.overview-section .row {
+    display: flex;
+    align-items: flex-start;
+}
+
+/* Left Title Base Style */
+.section-title {
+    color: #0b1c2d;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.25;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Left Title - Green Hover Effect */
+.section-title:hover {
+    color: #28a745;
+}
+
+/* Right Side Text Base Style */
+.highlight-text {
+    color: #28a745;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.45;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Right Side Text - Darker Green & Glow Hover Effect */
+.highlight-text:hover {
+    color: #1e7e34;
+    text-shadow: 0px 2px 8px rgba(40, 167, 69, 0.3);
+}
+
+/* Right Side Description Base Style */
+.section-desc {
+    color: #555555;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+/* Description - Green Hover Effect */
+.section-desc:hover {
+    color: #28a745;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+    .overview-section .row {
+        flex-direction: column;
+    }
+    
+    .section-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .highlight-text {
+        font-size: 17px;
+    }
+
+    .section-desc {
+        font-size: 12px;
+    }
+}
+
+
+
+/* Services Section Style */
+.services-section {
+    padding: 60px 0;
+    background-color: #f8f9fa;
+}
+
+
+.service-card {
+    background: #ffffff;
+    border-radius: 24px;          
+    overflow: hidden;            
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); 
+    text-align: center;
+    padding-bottom: 10px;
+    margin: 0 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+.service-img {
+    width: 100%;
+    height: 220px;               
+    overflow: hidden;
+}
+
+.service-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;          
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+.service-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #444444;
+    margin-top: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+
+/* Departments Section Base Style */
+.departments-section {
+    background-color: #ebf0e9;
+    padding: 80px 0;
+}
+
+.departments-section [class*='col-'] {
+    border: none; 
+}
+
+/* Header Text Style */
+.departments-section .section-header {
+    margin-bottom: 50px;
+    border-bottom: 1px solid #d0dad0; 
+    padding-bottom: 20px;
+}
+
+.departments-section .sub-heading {
+    color: #486358;
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.departments-section .main-heading {
+    color: #0b1c2d;
+    font-size: 38px;
+    font-weight: 800;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card & Icon Style */
+.department-card {
+    text-align: center;
+    padding: 30px 15px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.department-card:hover {
+    transform: translateY(-5px);
+}
+
+.department-card .icon-box {
+    font-size: 42px;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.department-card h3 {
+    color: #0b1c2d;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: color 0.3s ease;
+}
+
+.department-card:hover h3 {
+    color: #198754; 
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+    .departments-section {
+        padding: 50px 0;
+    }
+
+    .departments-section .main-heading {
+        font-size: 28px;
+    }
+
+    .department-card {
+        padding: 15px 5px;
+    }
+
+    .department-card .icon-box {
+        font-size: 32px;
+    }
+
+    .department-card h3 {
+        font-size: 16px;
+    }
+}
+
+
+
+/* Experts Section Base Style */
+.experts-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.experts-section [class*='col-'] {
+    border: none;
+}
+
+/* Header Line and Title */
+.experts-section .section-header {
+    margin-bottom: 40px;
+    border-bottom: 1px solid #e5e5e5;
+    padding-bottom: 15px;
+}
+
+.experts-section .main-heading {
+    color: #0b1c2d;
+    font-size: 32px;
+    font-weight: 800;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Expert Card Style */
+.expert-card {
+    text-align: left;
+    margin-bottom: 20px;
+    margin: 0 10px;
+}
+
+/* Image Container */
+.expert-img {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.expert-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    transition: transform 0.4s ease;
+}
+
+.expert-card:hover .expert-img img {
+    transform: scale(1.05);
+}
+
+/* Designation (Green Title) */
+.expert-card .designation {
+    color: #28a745;
+    font-size: 13px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Name Style */
+.expert-card .expert-name {
+    color: #0b1c2d;
+    font-size: 18px;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+.expert-card:hover .expert-name {
+    color: #28a745;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+    .experts-section {
+        padding: 40px 0;
+    }
+
+    .experts-section .main-heading {
+        font-size: 24px;
+    }
+
+    .expert-img {
+        height: 260px;
+    }
+
+    .expert-card .expert-name {
+        font-size: 16px;
+    }
+}
+
+
+/* CTA Section Base Style */
+.cta-section {
+    background-color: #28a745; /* সবুজ ব্যাকগ্রাউন্ড */
+    padding: 70px 0;
+}
+
+.cta-content {
+    max-width: 850px;
+    text-align: left;
+}
+
+/* Sub-title Style */
+.cta-section .sub-title {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading Style */
+.cta-section .cta-heading {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Button Style */
+.cta-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover Effect */
+.cta-btn:hover {
+    background-color: #0b1c2d;
+    color: #ffffff;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+    .cta-section {
+        padding: 40px 20px;
+    }
+
+    .cta-section .cta-heading {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .cta-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+
+
+/* Testimonial Section Style */
+.testimonial-section {
+    position: relative;
+    padding: 80px 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('img/hospital-bg.jpg') no-repeat center center/cover;
+    border-top: 4px solid #28a745;    
+    border-bottom: 4px solid #28a745; 
+    color: #ffffff;
+}
+
+.testimonial-section [class*='col-'] {
+    border: none;
+}
+
+.testimonial-section .row {
+    display: flex;
+    align-items: center;
+}
+
+/* Big White Quote Icon Style */
+.quote-icon {
+    font-size: 110px;
+    color: #ffffff;
+    line-height: 1;
+}
+
+/* Content Area */
+.testimonial-content {
+    max-width: 650px;
+}
+
+
+
+
+/* App Banner Section Style */
+.app-banner-section {
+    background-color: #acd4b4; 
+    /* padding: 60px 0; */
+    overflow: hidden;
+}
+
+.app-banner-section [class*='col-'] {
+    border: none;
+}
+
+.app-banner-section .row {
+    display: flex;
+    align-items: center;
+}
+
+/* Heading Style */
+.banner-heading {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 700;
+    /* line-height: 1.2; */
+    /* margin-bottom: 20px; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* White Divider Line */
+.divider {
+    width: 60px;
+    height: 2px;
+    background-color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* Paragraph Description Style */
+.banner-desc {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    /* margin-bottom: 35px; */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Get Started Button Style */
+.get-started-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 12px 28px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* Button Hover Effect */
+.get-started-btn:hover {
+    background-color: #0b1c2d;
+    color: #ffffff;
+}
+
+/* Mobile Mockup Image Style */
+.app-mockup img {
+    max-width: 200px;
+    width: 100%;
+    /* height: auto; */
+    display: block;
+    margin: 0 auto;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+    .app-banner-section {
+        padding: 40px 0;
+    }
+
+    .app-banner-section .row {
+        flex-direction: column;
+    }
+
+    .banner-heading {
+        font-size: 28px;
+    }
+
+    .banner-desc {
+        font-size: 13px;
+    }
+
+    .app-mockup {
+        margin-top: 00px;
+    }
+
+    .app-mockup img {
+        max-width: 240px;
+    }
+}
+
+
+
+/* Footer Wrapper Base Style */
+.footer-wrapper {
+    width: 100%;
+}
+
+.footer-top {
+    background-color: #0b1309; /* ডার্ক গ্রিন/ব্ল্যাক ব্যাকগ্রাউন্ড */
+    padding: 50px 0;
+    color: #ffffff;
+}
+
+.footer-top [class*='col-'] {
+    border: none;
+}
+
+.footer-top .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Newsletter Input & Button */
+.newsletter-form .input-group {
+    margin-bottom: 15px;
+}
+
+.newsletter-form input[type="email"] {
+    width: 100%;
+    max-width: 320px;
+    background: transparent;
+    border: 1px solid #334433;
+    border-radius: 4px;
+    padding: 10px 15px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.newsletter-form input[type="email"]::placeholder {
+    color: #889988;
+}
+
+.newsletter-form input[type="email"]:focus {
+    border-color: #4CAF50;
+}
+
+.signup-btn {
+    background-color: #4CAF50; /* গ্রিন বাটন */
+    color: #ffffff;
+    border: none;
+    padding: 10px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.signup-btn:hover {
+    background-color: #3e8e41;
+}
+
+/* Footer Links */
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    justify-content: center;
+}
+
+.footer-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-links li a.active,
+.footer-links li a:hover {
+    color: #4CAF50;
+}
+
+/* Social Media Icons */
+.footer-socials {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.footer-socials a {
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-socials a:hover {
+    color: #4CAF50;
+    transform: translateY(-2px);
+}
+
+/* Bottom Copyright Bar Style */
+.footer-bottom {
+    background-color: #0e1626; /* ছবি অনুযায়ী নেভি ব্লু/ডার্ক শেড */
+    padding: 18px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-bottom .container.relative {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.copyright-text {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Scroll To Top Button */
+.scroll-to-top {
+    position: absolute;
+    right: 0;
+    background-color: #4CAF50;
+    color: #ffffff;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.scroll-to-top:hover {
+    background-color: #3e8e41;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+    .footer-top {
+        padding: 35px 20px;
+    }
+
+    .footer-top .row {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .newsletter-form input[type="email"] {
+        max-width: 100%;
+    }
+
+    .footer-links,
+    .footer-socials {
+        justify-content: center;
+    }
+
+    .footer-bottom .container.relative {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .scroll-to-top {
+        position: static;
+    }
+}
